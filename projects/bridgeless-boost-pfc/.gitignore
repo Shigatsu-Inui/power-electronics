@@ -1,0 +1,9 @@
+*.slxc
+slprj/
+*.bak
+*.bak[0-9]
+/PFC/PWM/MDK-ARM/PWM/
+/PFC/PWM/MDK-ARM/.vscode/
+*.uvguix.*
+*.uvoptx
+*.lst
