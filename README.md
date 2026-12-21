@@ -4,7 +4,7 @@
 
 ## 项目索引
 
-首个项目待发布。发布后，本节会提供项目简介和目录链接。
+- [无桥 Boost PFC](projects/bridgeless-boost-pfc/) — Simulink 仿真模型与 STM32G474 PFC 控制固件。
 
 ## 项目资料
 
